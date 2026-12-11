@@ -1,5 +1,11 @@
 # TradeOS
 
+> **Development has moved to [les2232/tradeOS](https://github.com/les2232/tradeOS).**
+> This repository is kept for history. `main` reflects the April 2026 bot.
+> The latest work here, including the runtime safety fixes and the
+> fail-closed daily report, is on the `wip/ask-tradeos-base` branch.
+> The Ask TradeOS dashboard tab is on `feature/ask-tradeos`.
+
 TradeOS is a strategy-driven trading system with a broker adapter layer, shared live execution, backtesting, and offline research components. The current live backend is Alpaca.
 
 The current default operating rules are frozen in [TRADING_SPEC.md](TRADING_SPEC.md).
